@@ -49,7 +49,7 @@ export const portfolio = {
       description: [
         'Architecting a co-evolving system in which one agent generates an environment and proposes a task for another agent to complete. The system includes a reinforcement-learning loop designed to train both agents through their evolving interaction.',
       ],
-      status: 'Ongoing MS Research',
+      status: 'CVPR 2027',
       links: [],
     },
     {
