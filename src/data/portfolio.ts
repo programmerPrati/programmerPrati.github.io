@@ -47,7 +47,7 @@ export const portfolio = {
       title: 'Co-Evolving Web Agents',
       period: 'March 2026 — Present',
       description: [
-        'Architecting a co-evolving system in which one agent generates an environment and proposes a task for another agent to complete. The system includes a reinforcement-learning loop designed to train both agents through their evolving interaction.',
+        'Developing a co-evolving dual-agent system in which one agent explores the web and generates tasks grounded in what it discovers, while a second agent attempts to complete those tasks. Their interaction forms a reinforcement-learning loop designed to train both agents through continuously evolving tasks and environments.',
       ],
       status: 'CVPR 2027',
       links: [],
