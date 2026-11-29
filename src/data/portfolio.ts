@@ -66,7 +66,6 @@ export const portfolio = {
       description: [
         'Developed a framework for training multi-agent systems with LLM supervision across centralized and decentralized architectures. Robotic agents query an LLM directly for demonstrations, then learn collaborative behavior through imitation.',
       ],
-      status: 'First-author research paper in progress',
       links: [],
     },
     {
